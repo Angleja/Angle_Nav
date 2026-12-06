@@ -67,7 +67,7 @@ categories:
         url: https://study.163.com/
         icon: fas fa-chalkboard
         description: 在线学习平台
-        - name: Coursera
+      - name: Coursera
         url: https://www.coursera.org
         icon: fas fa-university
         description: 在线课程平台
