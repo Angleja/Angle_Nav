@@ -79,11 +79,11 @@ categories:
         url: https://www.grammarly.com
         icon: fas fa-spell-check
         description: 英文写作辅助工具
-      -name: LongManDictionary
+      - name: LongManDictionary
         url: https://www.dictionary.com
         icon: fas fa-book-open
         description: 在线词典
-      -name: CabridgeDictionary
+      - name: CabridgeDictionary
         url: https://dictionary.cambridge.org
         icon: fas fa-book-reader
         description: 剑桥词典
